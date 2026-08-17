@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_have_binary_flags",
+  "source_file": "utl-using-sql-arrays-and-do_over-to-cast_0_1-to-Y-N.sas",
+  "source_blob_sha": "acfb9e1a040b408bcb7c3d67fa714e945d9769b9",
+  "source_commit": "28c3ed8d793217cfd6f3fa55c28aa87fb2044d19",
+  "notes": "The repo's single .sas file is a SAS-L forum post mixing prose, ASCII banners, code, and captured log/output. This bundle isolates the self-contained data step (WORK.HAVE: 26 binary flag vars A-Z, one all-0 row, one all-1 row) verbatim, plus a PROC PRINT to surface the listing shown in the author's own captured output. The later PROC SQL cast to Y/N depends on %array and %do_over, community macros (Ian Whitlock / SAS-L) that are not defined anywhere in this repo, so that portion cannot be run without writing macro definitions ourselves rather than testing the author's own code."
+}
